@@ -1,0 +1,90 @@
+/* === General Page Layout === */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background: radial-gradient(circle at center, #0f0f0f, #000);
+  color: #fff;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* === Header === */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5em;
+  color: #00ffea;
+  text-shadow: 0 0 10px #00ffea, 0 0 20px #00ffea;
+}
+
+/* === Status Text === */
+#status {
+  margin: 1em 0;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px #ff00ea;
+}
+
+/* === Game Board === */
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 110px);
+  grid-template-rows: repeat(3, 110px);
+  gap: 8px;
+  justify-content: center;
+}
+
+/* === Board Cells === */
+.cell {
+  background: rgba(0, 0, 0, 0.8);
+  border: 2px solid #00ffea;
+  box-shadow: 0 0 10px #00ffea, inset 0 0 5px #00ffea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.15s ease, background 0.2s ease;
+}
+
+/* Hover Glow */
+.cell:hover {
+  background: rgba(0, 255, 234, 0.1);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ffea, inset 0 0 8px #00ffea;
+}
+
+/* === Win Highlight === */
+.cell.win {
+  background: rgba(255, 255, 0, 0.1);
+  box-shadow: 0 0 20px #ff0, inset 0 0 15px #ff0;
+  color: #ff0;
+}
+
+/* === Controls === */
+#controls {
+  margin-top: 1.5em;
+}
+
+button {
+  padding: 0.6em 1.2em;
+  margin: 0.3em;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  background: #ff00ea;
+  box-shadow: 0 0 10px #ff00ea, inset 0 0 5px #ff00ea;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #ff66f5;
+  box-shadow: 0 0 20px #ff00ea, inset 0 0 10px #ff00ea;
+  transform: scale(1.05);
+}
